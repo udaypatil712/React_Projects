@@ -1,0 +1,26 @@
+/* ======= Base Styles ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ======= Body (Theme Wrapper) ======= */
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* 🌙 DARK MODE */
+body.darkMode {
+  background: linear-gradient(135deg, #2e2e5b, #1f1f3b, #32305b);
+  color: #fff;
+}
+
+/* ☀️ LIGHT MODE */
+body.lightMode {
+  background: linear-gradient(135deg, #dcd6ff, #f0eaff, #ffffff);
+  color: #1e1e2f;
+}

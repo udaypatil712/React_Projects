@@ -1,0 +1,148 @@
+/* ====== FORM CONTAINER ====== */
+.formContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #f0f4ff, #eaf0ff);
+}
+
+/* ====== FORM BOX ====== */
+.form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(59, 100, 183, 0.15);
+  border-top: 5px solid #3b64b7;
+  transition: all 0.3s ease;
+}
+
+.form:hover {
+  box-shadow: 0 8px 25px rgba(59, 100, 183, 0.25);
+}
+
+/* ====== LABELS ====== */
+label {
+  font-weight: 600;
+  color: #2f2f2f;
+  font-size: 0.95rem;
+}
+
+/* ====== INPUTS & TEXTAREAS ====== */
+input,
+textarea {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #3b64b7;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(59, 100, 183, 0.3);
+}
+
+/* ====== BUTTON ====== */
+button {
+  margin-top: 10px;
+  padding: 10px 0;
+  background-color: #3b64b7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #2f54a3;
+  box-shadow: 0 4px 12px rgba(59, 100, 183, 0.3);
+  transform: translateY(-1px);
+}
+
+/* ====== DELETE BUTTON (OPTIONAL FLOAT) ====== */
+.deleteBtn {
+  position: absolute;
+  top: -15px;
+  right: -55px;
+  cursor: pointer;
+  color: #d11a2a;
+  font-size: 1.5rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.deleteBtn:hover {
+  color: #a00;
+  transform: scale(1.2);
+}
+
+/* ====== PLACEHOLDER STYLING ====== */
+input::placeholder,
+textarea::placeholder {
+  color: #aaa;
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 600px) {
+  .form {
+    max-width: 90%;
+    padding: 25px 20px;
+  }
+
+  .deleteBtn {
+    right: -35px;
+    font-size: 1.3rem;
+  }
+}
+
+/* ====== DARK MODE SUPPORT ====== */
+body.dark-mode .formContainer {
+  background: linear-gradient(135deg, #1f1f3b, #2e2e5b);
+}
+
+body.dark-mode .form {
+  background: #2a2a40;
+  color: #f5f5f5;
+  border-top: 5px solid #4b7ce0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode label {
+  color: #e0e0e0;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background: #3a3a55;
+  border: 1px solid #555;
+  color: #fff;
+}
+
+body.dark-mode input:focus,
+body.dark-mode textarea:focus {
+  border-color: #4b7ce0;
+  box-shadow: 0 0 5px rgba(75, 124, 224, 0.4);
+}
+
+body.dark-mode button {
+  background-color: #4b7ce0;
+}
+
+body.dark-mode button:hover {
+  background-color: #365db5;
+}

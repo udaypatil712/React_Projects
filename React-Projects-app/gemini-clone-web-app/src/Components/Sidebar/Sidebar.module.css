@@ -1,0 +1,148 @@
+
+
+/* Sidebar Container */
+.container {
+  
+  height: 100vh;
+ 
+  /* background-color: var(--sidebar-bg); */
+  color: var(--text-light);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition-property: width;
+  transition-duration: 6s;
+  transition-timing-function: ease-in-out;
+    scrollbar-width: none;
+  overflow-y: auto;
+}
+
+.lightContainer{
+  color: black;
+}
+ 
+
+.header {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+}
+.header .newChat{
+  margin-top: 20px;
+  background-color:rgb(49, 37, 37);
+  display: flex;
+  gap: 10px;
+  max-width: fit-content;
+  padding: 7px;
+  border-radius: 10px;
+
+}
+.header .newChatLight{
+  background: none;
+}
+
+.iconButton {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.1s ease-in-out;
+}
+.iconButton:hover {
+  color: var(--accent);
+}
+
+/* Show Recent Section */
+.showRecent {
+  opacity: 0.9;
+  margin: 40px 15px;
+  border: 1px solid var(--border-light);
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+  margin-bottom: 120%;
+   
+}
+ 
+.showRecent:hover {
+  border-color: var(--accent);
+  background: rgba(151, 86, 213, 0.1);
+}
+
+/* Footer */
+.footer {
+  padding: 15px 20px;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.footerItem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footerItem:hover {
+  color: var(--accent);
+  transform: scale(1.05);
+}
+
+.icon {
+  font-size: 1.4rem;
+}
+
+/* Hide text in collapsed state */
+ 
+/* Tablets and smaller screens */
+@media (max-width: 900px) {
+  .container {
+    width: 220px;
+  }
+}
+
+/* Mobile menu collapses */
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    max-width: 260px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translateX(-100%);
+    z-index: 3000;
+    transition: transform 0.3s ease;
+  }
+
+  .container.active {
+    transform: translateX(0);
+  }
+
+  .header {
+    margin: 15px;
+  }
+
+  .showRecent {
+    margin: 20px 10px;
+  }
+}
+
+/* Phones */
+@media (max-width: 480px) {
+  .container {
+    max-width: 200px;
+  }
+
+  .footerItem {
+    font-size: 1rem;
+  }
+
+  .icon {
+    font-size: 1.2rem;
+  }
+}
+

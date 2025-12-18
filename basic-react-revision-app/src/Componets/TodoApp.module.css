@@ -1,0 +1,85 @@
+/* ============ Global Reset ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+/* ============ Main Container ============ */
+.Container {
+  display: flex;
+  margin-left: 10%;
+  flex-direction: column;
+  max-width: fit-content;         /* fixed width for neat layout */
+  margin-top: 50px;
+  padding: 20px;
+  gap: 15px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  background-color: #9edaea;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ============ Input + Add Button ============ */
+#heading{
+    text-align: center;
+}
+.enterItems {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.enterItems input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin: 0;  /* ensures no leftover margins */
+}
+
+.enterItems button {
+  width: 80px;
+  height: 35px;
+  border-radius: 5px;
+  background-color: orange;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+
+/* ============ List of Items ============ */
+.items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  background-color: #dff6f6;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  gap: 10px;
+}
+
+.items span {
+  flex: 1;  /* text takes remaining space */
+}
+
+.items button {
+  width: 80px;
+  height: 35px;
+  border-radius: 5px;
+  background-color: #2196f3;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.items button:hover {
+  background-color: #1976d2;
+}

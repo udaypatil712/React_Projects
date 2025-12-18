@@ -1,0 +1,139 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main calculator container */
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;       /* ✅ Centers content horizontally */
+  justify-content: center;
+  max-width: 320px;
+  border: 1px solid black;
+  border-radius: 10px;       /* ✅ Rounded corners */
+  gap: 20px;
+  margin: 10% auto;          /* ✅ Centers entire container on page */
+  padding: 20px;
+  background-color: #f9f9f9; /* ✅ Light background for better look */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* ✅ Subtle shadow */
+}
+
+/* Display area */
+.display {
+  width: 100%;
+  text-align: right;
+  font-size: 1.5rem;
+  margin-top: 10px;
+   /* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main calculator container */
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;       /* ✅ Centers content horizontally */
+  justify-content: center;
+  max-width: 320px;
+  border: 1px solid black;
+  border-radius: 10px;       /* ✅ Rounded corners */
+  gap: 20px;
+  margin: 10% auto;          /* ✅ Centers entire container on page */
+  padding: 20px;
+  background-color: #f9f9f9; /* ✅ Light background for better look */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* ✅ Subtle shadow */
+}
+
+/* Display area */
+.display {
+  width: 100%;
+  text-align: right;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+/* Buttons container */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* ✅ 3 buttons per row */
+  gap: 10px; /* space between buttons */
+  width: 100%;
+}
+
+/* Individual button styling */
+button {
+  height: 70px;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border: none;
+  background-color: #4caf50; /* ✅ Nice green tone */
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #45a049; /* ✅ Slightly darker green on hover */
+}
+
+/* Input field styling */
+input {
+  width: 100%;
+  height: 40px;
+  padding: 5px 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #4caf50; /* ✅ Green border on focus */
+}
+
+}
+
+/* Buttons container */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* ✅ 3 buttons per row */
+  gap: 10px; /* space between buttons */
+  width: 100%;
+}
+
+/* Individual button styling */
+button {
+  height: 70px;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border: none;
+  background-color: #3f9f42; /* ✅ Nice green tone */
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #45a049; /* ✅ Slightly darker green on hover */
+}
+
+/* Input field styling */
+#input {
+  width: 100%;
+  height: 40px;
+  padding: 5px 10px;
+  font-size: 1rem;
+  border: 1px solid #822222;
+  border-radius: 5px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #125614; /* ✅ Green border on focus */
+}

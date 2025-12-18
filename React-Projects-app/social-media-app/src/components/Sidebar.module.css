@@ -1,0 +1,120 @@
+/* ====== SIDEBAR BASE ====== */
+.container {
+  width: 230px;
+  background: linear-gradient(180deg, #3b64b7, #557ccf);
+  color: #fff;
+  min-height: 100%;
+  padding: 18px 15px;
+  box-shadow: 2px 0 15px rgba(0, 0, 0, 0.15);
+  transition: width 0.4s ease, background 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* position: relative; */
+  overflow: hidden;
+  z-index: 999;
+  
+}
+
+/* COLLAPSED SIDEBAR */
+.closed {
+  width: 70px;
+  transition: width 0.4s ease;
+}
+
+/* TOGGLE BUTTON */
+.toggle {
+  font-size: 24px;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  width: 35px;
+  height: 35px;
+  text-align: center;
+  line-height: 35px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  align-self: flex-end;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.toggle:hover {
+  background-color: rgba(255, 255, 255, 0.35);
+  transform: rotate(90deg);
+}
+
+/* NAVBAR SECTION */
+.navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+/* LINKS */
+.link {
+  background: transparent;
+  border: none;
+  color: #fff;
+  text-align: left;
+  padding: 10px 15px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+  text-decoration: none;
+}
+
+.link:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateX(5px);
+}
+
+/* ACTIVE LINK */
+.active {
+  background: rgba(255, 255, 255, 0.25);
+  font-weight: 600;
+}
+ 
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-height: 100vh;
+    z-index: 1000;
+    padding: 15px;
+  }
+
+  .navbar {
+    gap: 10px;
+  }
+
+  .link {
+    font-size: 15px;
+    padding: 8px 12px;
+  }
+
+  .toggle {
+    position: absolute;
+    top: 15px;
+    right: -45px;
+    background-color: #3b64b7;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* ====== DARK MODE ====== */
+body.dark-mode .container {
+  background: linear-gradient(180deg, #1f1f3b, #2e2e5b);
+}
+
+body.dark-mode .link {
+  color: #ddd;
+}
+
+body.dark-mode .link:hover {
+  background: rgba(255, 255, 255, 0.1);
+}

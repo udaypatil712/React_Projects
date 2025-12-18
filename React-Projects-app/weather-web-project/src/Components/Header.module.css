@@ -1,0 +1,28 @@
+.container{
+    display: flex;
+    flex-direction: column; 
+    
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 60px;
+    margin-right: 70px;
+    margin-top: 30px;
+}
+.left{
+    display: flex;
+    gap: 10px;
+}
+.heading{
+    text-align: center;
+    margin-top: 13px;
+}
+.left span{
+    font-size: 2rem;
+}
+.modes span{
+     font-size: 1.7rem;
+}

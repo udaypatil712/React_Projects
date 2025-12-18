@@ -1,0 +1,366 @@
+/* ---------------- Main Layout ---------------- */
+.container {
+  height: 100vh;
+  /* background-color: #2c2b2b; */
+  color: #f1f1f1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: left 0.3s ease, width 0.3s ease;
+}
+
+.lightMode {
+  background-color: #bbb;
+}
+
+/* ---------------- Header ---------------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  height: 60px;
+  background: #2c2b2b;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 10;
+}
+
+.headerLight {
+  background-color: #5d3484;
+  color: white;
+  transition-duration: 0.2s;
+}
+
+#heading {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+#mode {
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#mode:hover {
+  color: #9756d5;
+}
+
+img {
+  height: 38px;
+  width: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #9756d5;
+}
+
+/* ---------------- Main ---------------- */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 100px;
+  padding: 20px;
+}
+
+.h2Name {
+  color: #9756d5;
+  font-size: 2.1rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.h2light {
+  color: #510c76;
+}
+
+/* ---------------- Chat Section ---------------- */
+/* ---------- Modern Animated Scrollbar ---------- */
+.showAnswerContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  width: 100%;
+  max-width: 900px;
+  padding: 30px;
+  overflow-y: auto;
+  height: 60vh;
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+  transition: all 0.3s ease;
+}
+
+/* ===== Chrome, Edge, Safari ===== */
+.showAnswerContainer::-webkit-scrollbar {
+  width: 8px;
+  transition: width 0.3s ease;
+}
+
+.showAnswerContainer::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.showAnswerContainer::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  transition: background 0.3s ease, opacity 0.4s ease;
+  opacity: 0; /* hidden by default */
+}
+
+/* Fade in scrollbar when hovering or scrolling */
+.showAnswerContainer:hover::-webkit-scrollbar-thumb {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.showAnswerContainer::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+/* ===== Optional: subtle grow effect on hover ===== */
+.showAnswerContainer:hover::-webkit-scrollbar {
+  width: 10px;
+}
+
+
+/* Chat Row Shared */
+.chatRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+}
+
+/* User Message */
+.userRow {
+  justify-content: flex-end;
+}
+
+.profilePic img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.chatBubbleGemini {
+  padding: 0.9rem 1rem;
+  border-radius: 18px 18px 0 18px;
+  max-width: 75%;
+  word-wrap: break-word;
+  font-size: 1rem;
+}
+
+/* Dark Mode */
+.dark-mode .chatBubbleGemini {
+  background: rgba(255, 255, 255, 0.1);
+  color: #f5f5f5;
+}
+
+/* Light Mode */
+.light-mode .lightchatBubbleGemini {
+  background: rgba(204, 39, 39, 0.1);
+  border: 2px solid black;
+  color: #150202;
+}
+
+
+/* Gemini Message */
+.geminiRow {
+  justify-content: flex-start;
+}
+
+.profileGemini {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #4b4bb5;
+  border-radius: 50%;
+  padding: 0.5rem;
+  min-width: 42px;
+  min-height: 42px;
+}
+
+.geminiIcon {
+  color: #fff;
+  font-size: 1.6rem;
+}
+
+.chatBubbleGemini {
+  background: rgba(255, 255, 255, 0.07);
+  padding: 30px;
+  border-radius: 18px 18px 18px 0;
+  max-width: 80%;
+  color: #ddd;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  word-wrap: break-word;
+    text-align: justify;
+}
+
+.chatBubbleGemini h2,
+.chatBubbleGemini h3,
+.chatBubbleGemini h4 {
+  color: #fff;
+  margin-top: 10px;
+}
+
+.chatBubbleGemini code {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 4px 6px;
+  border-radius: 5px;
+  font-family: "Courier New", monospace;
+}
+
+.chatBubbleGemini pre {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 1rem;
+  border-radius: 10px;
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+/* ---------------- Input Box ---------------- */
+.inputBox {
+  margin-top: 25px;
+  position: relative;
+  width: 100%;
+  max-width: 750px;
+}
+
+.textarea {
+  width: 100%;
+  font-size: 1rem;
+  border-radius: 20px;
+  outline: none;
+  background: rgba(239, 230, 230, 0.05);
+  padding: 20px 80px 20px 20px;
+  color: #f1f1f1;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  line-height: 1.5;
+  resize: none;
+  transition: all 0.3s ease;
+}
+
+.lightarea {
+  background-color: white;
+  border-color: #c6b8cd;
+  color: #2c2b2b;
+  font-size: large;
+}
+
+.lightarea:focus {
+  border-color: #c6b8cd;
+  box-shadow: 0 0 12px rgba(66, 61, 72, 0.7);
+}
+
+textarea:focus {
+  border-color: #9756d5;
+  box-shadow: 0 0 12px rgba(170, 153, 186, 0.4);
+}
+
+/* Icons beside input */
+.extra {
+  position: absolute;
+  top: 50%;
+  right: 25px;
+  display: flex;
+  gap: 12px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transform: translateY(-50%);
+  color: #bbb;
+}
+
+.extra span:hover {
+  color: #9756d5;
+  transform: scale(1.1);
+}
+
+/* ---------------- Responsive ---------------- */
+ 
+
+/* Large tablets */
+@media (max-width: 1024px) {
+  .showAnswerContainer {
+    max-width: 95%;
+    padding: 20px;
+    height: 65vh;
+  }
+  .inputBox {
+    max-width: 90%;
+  }
+}
+
+/* Tablets and landscape phones */
+@media (max-width: 768px) {
+  .header {
+    padding: 10px 15px;
+  }
+
+  .main {
+    margin-top: 80px;
+    padding: 15px;
+  }
+
+  .chatBubbleGemini {
+    max-width: 85%;
+    padding: 22px;
+    font-size: 0.9rem;
+  }
+
+  .textarea {
+    font-size: 0.9rem;
+    padding: 15px 70px 15px 15px;
+  }
+}
+
+/* Phones */
+@media (max-width: 480px) {
+  .header {
+    padding: 8px 12px;
+    height: 55px;
+  }
+
+  #heading {
+    font-size: 1.1rem;
+  }
+
+  .h2Name {
+    font-size: 1.5rem;
+  }
+
+  .showAnswerContainer {
+    height: 65vh;
+    padding: 12px;
+  }
+
+  .chatBubbleGemini {
+    max-width: 92%;
+    padding: 15px;
+    font-size: 0.85rem;
+  }
+
+  .textarea {
+    padding: 14px 60px 14px 14px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+  .chatBubbleGemini {
+    font-size: 0.78rem;
+  }
+  .textarea {
+    font-size: 0.78rem;
+  }
+}

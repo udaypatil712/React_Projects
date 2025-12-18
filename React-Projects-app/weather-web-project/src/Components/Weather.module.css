@@ -1,0 +1,239 @@
+/* ======= Base Styles ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #2e2e5b, #1f1f3b, #32305b);
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ======= Container ======= */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 30px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* ======= Search Box ======= */
+.searchCity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  backdrop-filter: blur(8px);
+  padding: 10px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(129, 80, 255, 0.2);
+}
+
+.inputBox {
+  position: relative;
+}
+
+.inputBox input {
+  width: 400px;
+  padding: 10px 10px 10px 38px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  background: rgba(50, 50, 83, 0.8);
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.1);
+}
+
+.inputBox input:focus {
+  background: rgba(75, 75, 115, 0.9);
+  box-shadow: 0 0 10px rgba(170, 132, 255, 0.4);
+}
+
+#icon {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: #aaa;
+  font-size: 20px;
+  pointer-events: none;
+  transition: color 0.3s;
+}
+
+.inputBox input:focus + #icon {
+  color: #b88cff;
+}
+
+/* ======= Button ======= */
+.searchCity button {
+  border-radius: 8px;
+  width: 80px;
+  height: 40px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border: none;
+  cursor: pointer;
+  transition: 0.4s ease;
+  box-shadow: 0 0 10px rgba(108, 71, 255, 0.4);
+}
+
+.searchCity button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+  box-shadow: 0 0 15px rgba(147, 112, 219, 0.7);
+}
+
+/* ======= Main Section ======= */
+main {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 20px;
+  padding: 30px 50px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  animation: slideUp 1.2s ease-in-out;
+}
+
+/* ======= Temperature Display ======= */
+.displayTemp {
+  width: 600px;
+  height: 200px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 5px 15px rgba(138, 43, 226, 0.2);
+  transition: all 0.5s ease-in-out;
+}
+
+.displayTemp:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 25px rgba(174, 106, 255, 0.4);
+}
+
+/* ======= City Info ======= */
+.cityName span {
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+.cityName p {
+  opacity: 0.8;
+}
+
+/* ======= Temperature Values ======= */
+.displayTemp .temprature {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.temprature span {
+  font-size: 3rem;
+  color: #a992ff;
+}
+
+.temprature h1 {
+  font-size: 5rem;
+  background: linear-gradient(to right, #9c6eff, #7fb7ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ======= Grid Section ======= */
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.item {
+  height: 120px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding-left: 15px;
+  transition: all 0.4s ease;
+  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.1);
+}
+
+.item:hover {
+  background: rgba(166, 111, 255, 0.25);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(169, 119, 255, 0.3);
+}
+
+#temp {
+  font-size: 1.6rem;
+}
+
+#tempName {
+  opacity: 0.6;
+}
+
+/* ======= Daily Forecast ======= */
+.daily {
+  margin-top: 30px;
+}
+
+.Days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+#day {
+  height: 120px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  font-size: small;
+  background: rgba(255, 255, 255, 0.08);
+  transition: all 0.4s ease;
+  margin-top: 10px;
+}
+
+#day:hover {
+  transform: translateY(-6px);
+  background: linear-gradient(135deg, #6675c1, #8f73ff);
+  box-shadow: 0 6px 20px rgba(118, 106, 255, 0.4);
+}
+
+#day .dayTemp {
+  display: flex;
+  gap: 15px;
+}
+
+#deg {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* ======= Animations ======= */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}

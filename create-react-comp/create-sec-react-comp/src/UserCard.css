@@ -1,0 +1,21 @@
+ 
+#form{
+    border: solid 1px black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem  ;
+    flex-direction: column;
+    padding: 50px;
+    background-color: aqua;
+}
+#click{
+    background-color: aqua;
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}

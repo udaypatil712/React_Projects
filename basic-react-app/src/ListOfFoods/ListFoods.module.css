@@ -1,0 +1,48 @@
+#main {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  border: 1px solid black;
+  flex-direction: column;
+  max-width: 500px;
+  gap: 13px;
+  padding: 10px;
+  margin-left: 10%;
+}
+
+input {
+  /* margin-left: 130px; */
+  padding-left: 10px;
+}
+
+#items {
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  padding-left: 130px;
+  gap: 9px;
+}
+
+span {
+  float: left;
+}
+
+#buttons {
+    height: 40px;
+  max-width: fit-content;
+  padding: 8px;
+  float: right;
+}
+
+section {
+  border: 1px solid black;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: skyblue;
+  transition: 0.3s;
+}
+
+/* When item is bought */
+.bought {
+  background-color: lightgreen;
+}

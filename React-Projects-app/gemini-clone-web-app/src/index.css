@@ -1,0 +1,139 @@
+:root {
+  --sidebar-width: 300px;
+  --sidebar-collapsed-width: 80px;
+  --sidebar-bg: #1c1616;
+  --accent: #9756d5;
+  --text-light: #f1f1f1;
+  --text-dark: #2c2b2b;
+  --border-light: rgba(255, 255, 255, 0.1);
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-light);
+  background-color: var(--sidebar-bg);
+  transition: all 0.3s ease;
+}
+
+/* Sidebar */
+.sideContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: var(--sidebar-width);
+  background-color: var(--sidebar-bg);
+  transition: width 0.3s ease;
+}
+
+/* Collapsed Sidebar */
+.sideContainer.collapsed {
+  width: var(--sidebar-collapsed-width);
+}
+
+/* Main Container */
+.maincontainer {
+  position: fixed;
+  top: 0;
+  left: var(--sidebar-width);
+  width: calc(100% - var(--sidebar-width));
+  height: 100vh;
+  transition: left 0.3s ease, width 0.3s ease, background-color 0.3s ease;
+  overflow-y: auto;
+  background-color: #2c2b2b;
+  color: var(--text-light);
+}
+
+/* When Sidebar is Collapsed */
+.maincontainer.expanded {
+  left: var(--sidebar-collapsed-width);
+  width: calc(100% - var(--sidebar-collapsed-width));
+}
+
+/* keep this block at the very end of index.css */
+
+/* ---------- Light & Dark Mode ---------- */
+
+body .dark-mode .maincontainer{
+  background-color: #2d2424;
+  color: var(--text-light);
+}
+body.dark-mode .sideContainer {
+  background-color: #1e1919;
+  color: var(--text-light);
+}
+
+/* 🌤 Light Mode - Sidebar */
+body.light-mode .sideContainer {
+  background: linear-gradient(180deg, #aaa5c9 0%, #e3e1f9 100%);
+  color: #2c2c2c;
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+body.light-mode .maincontainer {
+  background: linear-gradient(135deg, #ffffff 0%, #f6f9ff 100%);
+  color: #1e1e1e;
+}
+ 
+
+/* -------- Laptop (max 1100px) -------- */
+@media (max-width: 1100px) {
+  :root {
+    --sidebar-width: 240px;
+  }
+  .maincontainer {
+    left: 240px;
+    width: calc(100% - 240px);
+  }
+}
+
+/* -------- Tablets (max 900px) -------- */
+@media (max-width: 900px) {
+  :root {
+    --sidebar-width: 200px;
+  }
+  .maincontainer {
+    left: 200px;
+    width: calc(100% - 200px);
+  }
+}
+
+/* -------- Mobile/tablet small (max 768px) -------- */
+
+@media (max-width: 768px) {
+  .sideContainer {
+    transform: translateX(-100%);
+    width: var(--sidebar-width);
+    position: fixed;
+    z-index: 2000;
+    transition: transform 0.3s ease;
+  }
+
+  /* when active toggle */
+  .sideContainer.active {
+    transform: translateX(0);
+  }
+
+  /* main expands full width */
+  .maincontainer {
+    left: 0 !important;
+    width: 100% !important;
+  }
+}
+
+/* -------- Mobile phones (max 480px) -------- */
+@media (max-width: 480px) {
+  :root {
+    --sidebar-width: 180px;
+  }
+  .maincontainer {
+    padding: 0 5px;
+  }
+}

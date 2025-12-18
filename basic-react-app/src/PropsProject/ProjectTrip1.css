@@ -1,0 +1,32 @@
+#appContainer{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    display: inline-flex;
+    gap: 30px;
+}
+#main{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    max-width: 330px;
+    background-color: aqua;
+}
+.middle{
+    text-align: center;
+    gap: -10px;
+}
+.middle #p1{
+    padding: 10px;
+  text-align: center; 
+}
+.footer {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 30px;             /* proper spacing */
+  padding: 10px 0;       /* breathing space */
+  background-color: orange;
+  color: white;
+}

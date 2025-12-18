@@ -1,0 +1,16 @@
+.container {
+  background-color: rgb(56, 38, 38);
+  color: white;
+  display: flex;               /* enables flexbox */
+  justify-content: space-between; /* pushes left and right to opposite ends */
+  align-items: center;         /* vertically centers the items */
+  padding: 30px 20px;          /* add spacing */
+  border-bottom: 2px solid rgba(233, 216, 216, 0.3);
+}
+.left, .right {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* space between icon and text */
+  font-size: large;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}

@@ -1,0 +1,31 @@
+.footer {
+  text-align: center;
+  background-color: #fff;
+  border-top: 2px solid #ccc;
+  padding: 25px 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 10px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: #000;
+}
+
+.text {
+  color: #777;
+  font-size: 14px;
+  margin: 0;
+}

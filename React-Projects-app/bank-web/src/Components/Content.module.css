@@ -1,0 +1,10 @@
+.container{
+    margin-top: 20px;
+    margin-left: 30px;
+    height: 600px;
+    width: 900px;
+    border-radius: 14px;
+ 
+        border: 2px solid rgb(225, 216, 232 ,0.3);
+    background-color: rgb(65, 47, 47);
+}
